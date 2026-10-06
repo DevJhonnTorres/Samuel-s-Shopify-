@@ -63,7 +63,7 @@ function tn_primary_nav(): void {
 			'taxonomy'   => 'product_cat',
 			'hide_empty' => true,
 			'parent'     => 0,
-			'number'     => 5,
+			'number'     => 7,
 			'exclude'    => array( (int) get_option( 'default_product_cat' ) ),
 		)
 	);

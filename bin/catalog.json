@@ -1,0 +1,487 @@
+[
+  {
+    "sku": "TN-LAMP-01",
+    "name": "Lámpara LED de escritorio recargable",
+    "cat": "Hogar",
+    "regular": 159900,
+    "sale": 109900,
+    "cost": 38000,
+    "featured": true,
+    "eyebrow": "Hogar · Más vendido",
+    "short": "Luz cálida y fría regulable, batería de 12 horas y brazo flexible. Ideal para estudiar, trabajar o leer sin cables.",
+    "points": [
+      "3 tonos de luz y 5 niveles de brillo",
+      "Carga USB-C · 12 h de autonomía",
+      "Brazo flexible de 360°"
+    ],
+    "sections": [
+      [
+        "Tu luz, a tu manera",
+        "Tres tonos (cálido, neutro y frío) y cinco niveles de brillo. Cambias con un toque, sin apps ni cables."
+      ],
+      [
+        "Sin cables en tu escritorio",
+        "Batería recargable por USB-C con hasta 12 horas de uso. La mueves de la sala al cuarto cuando quieras."
+      ]
+    ],
+    "includes": [
+      "Lámpara LED",
+      "Cable USB-C",
+      "Manual en español"
+    ]
+  },
+  {
+    "sku": "TN-MOP-01",
+    "name": "Trapero giratorio 360° con balde escurridor",
+    "cat": "Hogar",
+    "regular": 149900,
+    "sale": 109900,
+    "cost": 39900,
+    "featured": true,
+    "short": "Trapeas sin agacharte y sin mojarte las manos: el balde lava y escurre el trapero con solo pisar el pedal.",
+    "points": [
+      "Balde con centrifugado por pedal",
+      "Cabeza giratoria 360° para esquinas",
+      "Incluye 2 mechas de microfibra"
+    ],
+    "sections": [
+      [
+        "Escurre sin tocar el agua",
+        "Metes el trapero en el balde, pisas el pedal y queda listo. Tus manos siempre secas."
+      ],
+      [
+        "Llega a todos los rincones",
+        "La cabeza gira 360° y entra debajo de camas y muebles sin esfuerzo."
+      ]
+    ],
+    "includes": [
+      "Balde escurridor",
+      "Palo extensible",
+      "2 mechas de microfibra"
+    ]
+  },
+  {
+    "sku": "TN-MAL-01",
+    "name": "Set organizador de maleta (6 piezas)",
+    "cat": "Viajes",
+    "regular": 109900,
+    "sale": 79900,
+    "cost": 20900,
+    "featured": false,
+    "short": "Seis bolsas de distintos tamaños para que la maleta cierre y encuentres todo sin desordenar.",
+    "points": [
+      "6 bolsas de 3 tamaños",
+      "Tela liviana y resistente al agua",
+      "Bolsa para ropa sucia y zapatos"
+    ],
+    "sections": [
+      [
+        "Todo en su lugar",
+        "Ropa, zapatos, cables y productos de aseo separados. Abres la maleta y encuentras lo que buscas."
+      ],
+      [
+        "Más espacio en la maleta",
+        "Las bolsas compactan la ropa para que te quepa más sin pagar exceso de equipaje."
+      ]
+    ],
+    "includes": [
+      "3 cubos de ropa",
+      "Bolsa para zapatos",
+      "Neceser",
+      "Bolsa para cables"
+    ]
+  },
+  {
+    "sku": "TN-AUD-01",
+    "name": "Audífonos inalámbricos con estuche de carga",
+    "cat": "Tecnología",
+    "regular": 189900,
+    "sale": 139900,
+    "cost": 52000,
+    "featured": true,
+    "short": "Bluetooth 5.3, estuche de carga y hasta 24 horas de batería en total. Para el bus, el gimnasio o la oficina.",
+    "points": [
+      "Bluetooth 5.3 · conexión estable",
+      "24 h de batería con el estuche",
+      "Micrófono para llamadas"
+    ],
+    "sections": [
+      [
+        "Te duran todo el día",
+        "Hasta 6 horas por carga y 24 horas con el estuche. Lo cargas con el mismo cable del celular."
+      ],
+      [
+        "Se conectan solos",
+        "Abres el estuche y se emparejan con tu celular, Android o iPhone."
+      ]
+    ],
+    "includes": [
+      "Audífonos",
+      "Estuche de carga",
+      "Cable USB-C",
+      "Almohadillas de 3 tallas"
+    ]
+  },
+  {
+    "sku": "TN-SOP-01",
+    "name": "Soporte magnético de celular para carro (2 unidades)",
+    "cat": "Tecnología",
+    "regular": 109900,
+    "sale": 79900,
+    "cost": 22000,
+    "featured": false,
+    "short": "Pega el celular con un imán fuerte a la rejilla o al tablero. Uno para tu carro y otro para regalar.",
+    "points": [
+      "Imán de neodimio de alta fuerza",
+      "Gira 360° en vertical u horizontal",
+      "Funciona con cualquier celular"
+    ],
+    "sections": [
+      [
+        "Una mano en el timón",
+        "Acercas el celular y queda fijo. Para quitarlo, lo jalas. Ideal para usar Waze o Google Maps."
+      ],
+      [
+        "No raya ni daña",
+        "Incluye placas metálicas delgadas para poner detrás del forro."
+      ]
+    ],
+    "includes": [
+      "2 soportes magnéticos",
+      "4 placas metálicas",
+      "Adhesivos de repuesto"
+    ]
+  },
+  {
+    "sku": "TN-CAM-01",
+    "name": "Cámara de seguridad WiFi 360° con visión nocturna",
+    "cat": "Tecnología",
+    "regular": 229900,
+    "sale": 169900,
+    "cost": 69000,
+    "featured": false,
+    "short": "Mira tu casa desde el celular en tiempo real, con giro de 360°, audio de dos vías y alertas de movimiento.",
+    "points": [
+      "Resolución Full HD 1080p",
+      "Visión nocturna y alertas de movimiento",
+      "Habla y escucha desde la app"
+    ],
+    "sections": [
+      [
+        "Tu casa en el celular",
+        "Ves en vivo desde cualquier lugar y giras la cámara con el dedo para revisar toda la habitación."
+      ],
+      [
+        "Te avisa si algo se mueve",
+        "Recibes una notificación con video cuando detecta movimiento, de día o de noche."
+      ]
+    ],
+    "includes": [
+      "Cámara",
+      "Adaptador de corriente",
+      "Kit de instalación en pared"
+    ]
+  },
+  {
+    "sku": "TN-PRO-01",
+    "name": "Mini proyector portátil HD",
+    "cat": "Tecnología",
+    "regular": 449900,
+    "sale": 349900,
+    "cost": 145000,
+    "featured": false,
+    "shipping": 18000,
+    "short": "Cine en casa en la pared del cuarto: hasta 120 pulgadas, conexión WiFi al celular y parlante integrado.",
+    "points": [
+      "Imagen de hasta 120\"",
+      "Conexión WiFi y HDMI",
+      "Parlante integrado"
+    ],
+    "sections": [
+      [
+        "La pantalla más grande de tu casa",
+        "Proyecta películas, partidos o videojuegos en cualquier pared blanca."
+      ],
+      [
+        "Conecta tu celular sin cables",
+        "Duplica la pantalla por WiFi o conecta un TV Box o consola por HDMI."
+      ]
+    ],
+    "includes": [
+      "Proyector",
+      "Control remoto",
+      "Cable de corriente",
+      "Cable HDMI"
+    ]
+  },
+  {
+    "sku": "TN-MAS-01",
+    "name": "Masajeador de cuello eléctrico con calor",
+    "cat": "Bienestar",
+    "regular": 219900,
+    "sale": 159900,
+    "cost": 61000,
+    "featured": true,
+    "short": "Calor suave y 6 modos de masaje para aliviar la tensión del cuello después del trabajo.",
+    "points": [
+      "6 modos y 3 intensidades",
+      "Función de calor",
+      "Recargable por USB"
+    ],
+    "sections": [
+      [
+        "Alivio en 15 minutos",
+        "Te lo pones como collar y elige modo e intensidad. Se apaga solo a los 15 minutos."
+      ],
+      [
+        "Calor que relaja",
+        "La función de calor suelta los músculos tensos por el computador o el celular."
+      ]
+    ],
+    "includes": [
+      "Masajeador",
+      "Cable USB",
+      "Manual en español"
+    ]
+  },
+  {
+    "sku": "TN-PIS-01",
+    "name": "Pistola masajeadora muscular mini",
+    "cat": "Bienestar",
+    "regular": 209900,
+    "sale": 149900,
+    "cost": 58000,
+    "featured": false,
+    "short": "Masaje de percusión para recuperar los músculos después del gimnasio, correr o un día de pie.",
+    "points": [
+      "4 cabezales intercambiables",
+      "6 velocidades",
+      "Batería para 2 semanas de uso"
+    ],
+    "sections": [
+      [
+        "Recuperación de gimnasio en casa",
+        "Suelta los músculos cargados después de entrenar."
+      ],
+      [
+        "Cabe en el bolso",
+        "Pesa menos de medio kilo y viene con estuche para llevarla al gimnasio."
+      ]
+    ],
+    "includes": [
+      "Pistola masajeadora",
+      "4 cabezales",
+      "Estuche",
+      "Cable USB-C"
+    ]
+  },
+  {
+    "sku": "TN-POS-01",
+    "name": "Corrector de postura ajustable (2 unidades)",
+    "cat": "Bienestar",
+    "regular": 139900,
+    "sale": 99900,
+    "cost": 34000,
+    "featured": false,
+    "short": "Te recuerda mantener la espalda recta mientras trabajas o estudias. Uno para ti y otro para alguien de la casa.",
+    "points": [
+      "Ajustable a tu talla",
+      "Tela transpirable",
+      "Se usa debajo de la ropa"
+    ],
+    "sections": [
+      [
+        "Espalda recta sin pensarlo",
+        "Lleva los hombros hacia atrás de forma suave para que no te encorves frente al computador."
+      ],
+      [
+        "Cómodo todo el día",
+        "Tela respirable y acolchada en las axilas para usarlo varias horas."
+      ]
+    ],
+    "includes": [
+      "2 correctores de postura",
+      "Guía de tallas y uso"
+    ]
+  },
+  {
+    "sku": "TN-ORG-01",
+    "name": "Organizador giratorio de especias con 12 frascos",
+    "cat": "Cocina",
+    "regular": 119900,
+    "sale": 89900,
+    "cost": 27000,
+    "featured": false,
+    "short": "Gira 360°, ocupa poco espacio en el mesón y deja todos los condimentos a la mano.",
+    "points": [
+      "Incluye 12 frascos con tapa dosificadora",
+      "Gira 360°",
+      "Etiquetas para marcar"
+    ],
+    "sections": [
+      [
+        "Todo a la mano mientras cocinas",
+        "Giras y encuentras el condimento sin abrir gabinetes."
+      ],
+      [
+        "Ordena el mesón",
+        "Doce frascos en el espacio de un plato."
+      ]
+    ],
+    "includes": [
+      "Base giratoria",
+      "12 frascos",
+      "Etiquetas"
+    ]
+  },
+  {
+    "sku": "TN-PIC-01",
+    "name": "Picador de verduras multifunción 12 en 1",
+    "cat": "Cocina",
+    "regular": 139900,
+    "sale": 99900,
+    "cost": 32000,
+    "featured": false,
+    "short": "Pica cebolla, tomate y papa en cubos o tiras en segundos, sin llorar y sin ensuciar el mesón.",
+    "points": [
+      "8 cuchillas intercambiables",
+      "Recipiente de 1,2 L incluido",
+      "Apto para lavaplatos"
+    ],
+    "sections": [
+      [
+        "Picado parejo en segundos",
+        "Pones la verdura, bajas la tapa y queda en cubos iguales dentro del recipiente."
+      ],
+      [
+        "Sin llorar con la cebolla",
+        "La tapa cerrada evita que el olor te llegue a los ojos."
+      ]
+    ],
+    "includes": [
+      "Picador con recipiente",
+      "8 cuchillas",
+      "Pelador",
+      "Cepillo de limpieza"
+    ]
+  },
+  {
+    "sku": "TN-FRE-01",
+    "name": "Freidora de aire 4,5 L digital",
+    "cat": "Cocina",
+    "regular": 429900,
+    "sale": 329900,
+    "cost": 165000,
+    "featured": false,
+    "shipping": 22000,
+    "short": "Papas, pollo y empanadas crocantes con una cucharada de aceite. Panel digital con 8 programas.",
+    "points": [
+      "Capacidad de 4,5 L (3–4 personas)",
+      "8 programas automáticos",
+      "Canasta antiadherente desmontable"
+    ],
+    "sections": [
+      [
+        "Crocante sin aceite",
+        "Cocina con aire caliente: menos grasa, menos olor en la casa y nada de aceite que botar."
+      ],
+      [
+        "Un toque y listo",
+        "Programas para papas, pollo, carne, pescado, pan y más. Temporizador con apagado automático."
+      ]
+    ],
+    "includes": [
+      "Freidora de aire",
+      "Canasta antiadherente",
+      "Recetario"
+    ]
+  },
+  {
+    "sku": "TN-CEP-01",
+    "name": "Kit quitapelo para mascotas: cepillo autolimpiable + guante",
+    "cat": "Mascotas",
+    "regular": 109900,
+    "sale": 79900,
+    "cost": 22000,
+    "featured": false,
+    "short": "Saca el pelo suelto de perros y gatos con el cepillo y termina con el guante. Menos pelo en el sofá y la ropa.",
+    "points": [
+      "Cepillo con botón de autolimpieza",
+      "Guante de silicona para baño y masaje",
+      "Para perros y gatos"
+    ],
+    "sections": [
+      [
+        "Adiós pelo en el sofá",
+        "Unas pasadas al día recogen el pelo muerto antes de que llegue a la casa."
+      ],
+      [
+        "Se limpia solo",
+        "Presionas el botón, las cerdas se esconden y el pelo cae a la basura."
+      ]
+    ],
+    "includes": [
+      "Cepillo autolimpiable",
+      "Guante quitapelo de silicona"
+    ]
+  },
+  {
+    "sku": "TN-FUE-01",
+    "name": "Fuente bebedero para gatos 2 L con filtro",
+    "cat": "Mascotas",
+    "regular": 159900,
+    "sale": 119900,
+    "cost": 45000,
+    "featured": false,
+    "short": "Agua fresca y en movimiento todo el día para que tu gato tome más agua. Silenciosa y con filtro.",
+    "points": [
+      "Capacidad de 2 L",
+      "Filtro de carbón activado",
+      "Bomba silenciosa"
+    ],
+    "sections": [
+      [
+        "Tu gato tomará más agua",
+        "Los gatos prefieren el agua en movimiento, así se mantienen mejor hidratados."
+      ],
+      [
+        "Agua limpia por más tiempo",
+        "El filtro atrapa pelos y residuos. Solo cambias el agua cada pocos días."
+      ]
+    ],
+    "includes": [
+      "Fuente",
+      "Filtro de carbón",
+      "Cable USB"
+    ]
+  },
+  {
+    "sku": "TN-MES-01",
+    "name": "Mesa de actividades didáctica para bebé",
+    "cat": "Bebés",
+    "regular": 109900,
+    "sale": 79900,
+    "cost": 19900,
+    "featured": false,
+    "short": "Luces, sonidos y piezas para tocar que estimulan a tu bebé mientras aprende a pararse.",
+    "points": [
+      "Para bebés desde 12 meses",
+      "Luces, música y piezas móviles",
+      "Patas desmontables para jugar en el piso"
+    ],
+    "sections": [
+      [
+        "Juega y aprende",
+        "Botones, engranajes y figuras que desarrollan la coordinación y la curiosidad."
+      ],
+      [
+        "Crece con tu bebé",
+        "Sin patas, para jugar sentado. Con patas, para jugar de pie."
+      ]
+    ],
+    "includes": [
+      "Mesa de actividades",
+      "Patas desmontables"
+    ]
+  }
+]

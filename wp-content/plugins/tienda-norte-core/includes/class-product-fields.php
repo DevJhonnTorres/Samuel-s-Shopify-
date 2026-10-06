@@ -79,6 +79,6 @@ class TN_Product_Fields {
 	 */
 	public static function key_points( WC_Product $product ): array {
 		$raw = (string) $product->get_meta( '_tn_key_points' );
-		return array_values( array_filter( array_map( 'trim', explode( "\n", $raw ) ) ) );
+		return array_values( array_filter( array_map( 'trim', preg_split( '/\r?\n|\\\\n/', $raw ) ) ) );
 	}
 }

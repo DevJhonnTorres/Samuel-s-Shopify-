@@ -10,7 +10,10 @@ Tienda de dropshipping para Colombia: **WooCommerce + pago contra entrega + Womp
 ```
 docker-compose.yml                    WordPress + MariaDB + WP-CLI
 bin/setup.sh                          instala y configura todo (COP, Colombia, plugins, URLs en español)
-bin/demo-products.php                 4 productos de ejemplo (--demo)
+bin/catalog.json                      catálogo de 16 productos (fuente única)
+bin/demo-products.php                 carga el catálogo en WooCommerce (--demo)
+bin/catalog-to-csv.php                genera el CSV de importación
+catalogo/productos-woocommerce.csv    CSV listo para WooCommerce → Productos → Importar
 wp-content/themes/tienda-norte/       tema propio (sin tema padre)
 wp-content/plugins/tienda-norte-core/ lógica del negocio
 ```
@@ -41,7 +44,7 @@ El margen descuenta el costo esperado de devoluciones: con un `r` % de pedidos q
 ```bash
 cp .env.example .env          # pon tu número de WhatsApp en TN_WHATSAPP
 docker compose up -d
-./bin/setup.sh --demo         # --demo crea productos de ejemplo
+./bin/setup.sh --demo         # --demo carga el catálogo
 ```
 
 Abre http://localhost:8080 (admin en `/wp-admin`, usuario y clave del `.env`).
@@ -51,6 +54,20 @@ Margen de todos los productos:
 ```bash
 docker compose run --rm wpcli wp tienda-norte margen
 ```
+
+## Catálogo
+
+16 productos en 7 categorías (hogar, tecnología, bienestar, cocina, mascotas, viajes, bebés), elegidos entre los
+que más se mueven en dropshipping contra entrega en Colombia. Cada uno trae descripción, puntos clave, precio con
+descuento en COP y **costo proveedor estimado** para el cálculo de margen. Los precios siguen la regla de vender a
+~2,5–3× el costo; los de menor valor van en paquete (2 unidades o kit) para que el margen no quede negativo con
+~$25.000 de anuncios por venta.
+
+- **Cargarlo en un WordPress ya instalado**: WooCommerce → Productos → Importar → `catalogo/productos-woocommerce.csv`
+  (las columnas se asignan solas; deja marcada la opción de actualizar si ya existen).
+- **Cambiar productos**: edita `bin/catalog.json`, corre `php bin/catalog-to-csv.php > catalogo/productos-woocommerce.csv`
+  o `wp eval-file bin/demo-products.php` (crea o actualiza por SKU).
+- Los costos y precios son estimados: reemplázalos por los reales de Dropi antes de pautar. Faltan las fotos.
 
 ## Pendiente para salir a producción
 - [ ] Llaves de **Wompi** en *WooCommerce → Ajustes → Pagos* (para quien quiera pagar en línea con tarjeta, PSE o Nequi).

@@ -86,7 +86,7 @@ echo "→ Ajustes de Tienda Norte"
 [[ -n "$TN_WHATSAPP" ]] && wp option update tn_whatsapp "$TN_WHATSAPP"
 
 if [[ $DEMO -eq 1 ]]; then
-	echo "→ Productos de ejemplo"
+	echo "→ Catálogo (bin/catalog.json)"
 	wp eval-file "$SCRIPTS_DIR/demo-products.php"
 fi
 
