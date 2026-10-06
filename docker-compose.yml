@@ -1,0 +1,50 @@
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_DATABASE: ${DB_NAME:-tienda}
+      MARIADB_USER: ${DB_USER:-tienda}
+      MARIADB_PASSWORD: ${DB_PASSWORD:-tienda}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root}
+    volumes:
+      - db_data:/var/lib/mysql
+
+  wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "${WP_PORT:-8080}:80"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: ${DB_NAME:-tienda}
+      WORDPRESS_DB_USER: ${DB_USER:-tienda}
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:-tienda}
+      WORDPRESS_DEBUG: ${WP_DEBUG:-1}
+    volumes:
+      - wp_core:/var/www/html
+      - ./wp-content/themes/tienda-norte:/var/www/html/wp-content/themes/tienda-norte
+      - ./wp-content/plugins/tienda-norte-core:/var/www/html/wp-content/plugins/tienda-norte-core
+
+  wpcli:
+    image: wordpress:cli-php8.3
+    depends_on:
+      - db
+      - wordpress
+    user: "33:33"
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: ${DB_NAME:-tienda}
+      WORDPRESS_DB_USER: ${DB_USER:-tienda}
+      WORDPRESS_DB_PASSWORD: ${DB_PASSWORD:-tienda}
+    volumes:
+      - wp_core:/var/www/html
+      - ./wp-content/themes/tienda-norte:/var/www/html/wp-content/themes/tienda-norte
+      - ./wp-content/plugins/tienda-norte-core:/var/www/html/wp-content/plugins/tienda-norte-core
+      - ./bin:/scripts:ro
+
+volumes:
+  db_data:
+  wp_core:
